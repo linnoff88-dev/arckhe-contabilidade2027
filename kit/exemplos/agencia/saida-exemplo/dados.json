@@ -1,0 +1,291 @@
+{
+  "versao": "1.0.0",
+  "empresa": {
+    "nome": "Agência Exemplo Ltda (dados fictícios)",
+    "regime": "presumido",
+    "atividade": "agência de marketing digital (serviços)"
+  },
+  "premissas": {
+    "cenarios_cbs_pct": [
+      8.8,
+      11.3
+    ],
+    "ibs_2027_pct": 0.1,
+    "reducao_aliquota_pct": 0,
+    "prazo_medio_recebimento_dias": 20,
+    "dia_vencimento_impostos": 25,
+    "vendas_para_empresas_pct": 90,
+    "despesa_alerta_fator": 1.3,
+    "despesa_alerta_minimo": 300.0,
+    "margem_alvo_pct": 15
+  },
+  "numeros": {
+    "receita_periodo": {
+      "valor": 985000.0,
+      "texto": "R$ 985.000,00",
+      "origem": "soma de receita em mensal.csv, 12/2025 a 11/2026 (12 meses)"
+    },
+    "lucro_periodo": {
+      "valor": 195047.5,
+      "texto": "R$ 195.047,50",
+      "origem": "receita − custo_direto − despesas_operacionais − pis_cofins_pago − outros_impostos"
+    },
+    "margem_pct": {
+      "valor": 19.8018,
+      "texto": "19,8%",
+      "origem": "lucro_periodo ÷ receita_periodo"
+    },
+    "meses": {
+      "valor": 12,
+      "texto": "12",
+      "origem": "mensal.csv, 12/2025 a 11/2026 (12 meses)"
+    },
+    "margem_ult3_pct": {
+      "valor": 20.3649,
+      "texto": "20,4%",
+      "origem": "margem dos 3 últimos meses de mensal.csv"
+    },
+    "margem_antes_pct": {
+      "valor": 19.5902,
+      "texto": "19,6%",
+      "origem": "margem dos meses anteriores aos 3 últimos"
+    },
+    "saldo_final": {
+      "valor": 34000.0,
+      "texto": "R$ 34.000,00",
+      "origem": "saldo_caixa_fim de 11/2026 (mensal.csv linha 13)"
+    },
+    "saidas_medias_mes": {
+      "valor": 65829.375,
+      "texto": "R$ 65.829,38",
+      "origem": "média mensal de custo_direto + despesas_operacionais + impostos"
+    },
+    "meses_folego": {
+      "valor": 0.5,
+      "texto": "0,5",
+      "origem": "saldo_final ÷ saidas_medias_mes"
+    },
+    "compras_credito_ano": {
+      "valor": 119200.0,
+      "texto": "R$ 119.200,00",
+      "origem": "compras_com_credito de mensal.csv, 12/2025 a 11/2026 (12 meses), anualizado (× 12 ÷ 12)"
+    },
+    "pis_cofins_ano": {
+      "valor": 35952.5,
+      "texto": "R$ 35.952,50",
+      "origem": "pis_cofins_pago de mensal.csv, 12/2025 a 11/2026 (12 meses), anualizado (× 12 ÷ 12)"
+    },
+    "ibs_pct": {
+      "valor": 0.1,
+      "texto": "0,1%",
+      "origem": "IBS de 2027 (art. 344 LC 214: 0,05% estadual + 0,05% municipal)"
+    },
+    "ibs_pp": {
+      "valor": 0.1,
+      "texto": "0,1",
+      "origem": "redução da CBS em 2027, em pontos percentuais (art. 347 LC 214)"
+    },
+    "cbs_8_8_aliq": {
+      "valor": 8.8,
+      "texto": "8,8%",
+      "origem": "cenário de alíquota da CBS (empresa.json)"
+    },
+    "cbs_8_8_imposto_ano": {
+      "valor": 76190.4,
+      "texto": "R$ 76.190,40",
+      "origem": "(receita − compras_com_credito) × (8,70% CBS + 0,1% IBS = 8,8%) × (1 − 0% de redução), anualizado"
+    },
+    "cbs_8_8_diferenca_ano": {
+      "valor": 40237.9,
+      "texto": "R$ 40.237,90",
+      "origem": "cbs_8_8_imposto_ano − pis_cofins_ano"
+    },
+    "cbs_11_3_aliq": {
+      "valor": 11.3,
+      "texto": "11,3%",
+      "origem": "cenário de alíquota da CBS (empresa.json)"
+    },
+    "cbs_11_3_imposto_ano": {
+      "valor": 97835.4,
+      "texto": "R$ 97.835,40",
+      "origem": "(receita − compras_com_credito) × (11,20% CBS + 0,1% IBS = 11,3%) × (1 − 0% de redução), anualizado"
+    },
+    "cbs_11_3_diferenca_ano": {
+      "valor": 61882.9,
+      "texto": "R$ 61.882,90",
+      "origem": "cbs_11_3_imposto_ano − pis_cofins_ano"
+    },
+    "split_dias": {
+      "valor": 20,
+      "texto": "20",
+      "origem": "venda no meio do mês, recebida em 20 dias, imposto vence dia 25 do mês seguinte"
+    },
+    "split_imposto_bruto_mes": {
+      "valor": 9275.4167,
+      "texto": "R$ 9.275,42",
+      "origem": "receita média × 11,3% (CBS + IBS) × (1 − redução)"
+    },
+    "split_giro": {
+      "valor": 6183.6111,
+      "texto": "R$ 6.183,61",
+      "origem": "split_imposto_bruto_mes × split_dias ÷ 30 (estimativa máxima, sem descontar créditos)"
+    },
+    "split_giro_pct_saldo": {
+      "valor": 18.1871,
+      "texto": "18,2%",
+      "origem": "split_giro ÷ saldo_final"
+    },
+    "vendas_empresas_pct": {
+      "valor": 90.0,
+      "texto": "90,0%",
+      "origem": "empresa.json (vendas_para_empresas_pct)"
+    },
+    "desp_0_atual": {
+      "valor": 4600.0,
+      "texto": "R$ 4.600,00",
+      "origem": "despesas.csv, Softwares e assinaturas em 11/2026"
+    },
+    "desp_0_media": {
+      "valor": 2620.0,
+      "texto": "R$ 2.620,00",
+      "origem": "despesas.csv, média de Softwares e assinaturas nos 5 meses anteriores"
+    },
+    "desp_0_acima": {
+      "valor": 1980.0,
+      "texto": "R$ 1.980,00",
+      "origem": "desp_0_atual − desp_0_media"
+    },
+    "outros_impostos_pct": {
+      "valor": 10.0,
+      "texto": "10,0%",
+      "origem": "outros impostos sobre a venda ÷ receita (ISS/ICMS, IR/CSLL do Presumido ou DAS)"
+    },
+    "rateio_fixas_pct": {
+      "valor": 36.1929,
+      "texto": "36,2%",
+      "origem": "despesas_operacionais ÷ receita (rateio das despesas fixas pelo preço)"
+    },
+    "fator_credito_pct": {
+      "valor": 39.8662,
+      "texto": "39,9%",
+      "origem": "compras_com_credito ÷ custo_direto (parte do custo que gera crédito)"
+    },
+    "prod_0_margem_hoje": {
+      "valor": 27.3,
+      "texto": "27,3%",
+      "origem": "produtos.csv linha 2: lucro por venda ÷ preço, hoje (comum.margem_item)"
+    },
+    "prod_0_margem_2027": {
+      "valor": 20.6797,
+      "texto": "20,7%",
+      "origem": "produtos.csv linha 2: lucro por venda ÷ preço, 2027 no pior cenário"
+    },
+    "prod_1_margem_hoje": {
+      "valor": 25.1571,
+      "texto": "25,2%",
+      "origem": "produtos.csv linha 3: lucro por venda ÷ preço, hoje (comum.margem_item)"
+    },
+    "prod_1_margem_2027": {
+      "valor": 18.6333,
+      "texto": "18,6%",
+      "origem": "produtos.csv linha 3: lucro por venda ÷ preço, 2027 no pior cenário"
+    },
+    "prod_2_margem_hoje": {
+      "valor": -5.8429,
+      "texto": "-5,8%",
+      "origem": "produtos.csv linha 4: lucro por venda ÷ preço, hoje (comum.margem_item)"
+    },
+    "prod_2_margem_2027": {
+      "valor": -10.9702,
+      "texto": "-11,0%",
+      "origem": "produtos.csv linha 4: lucro por venda ÷ preço, 2027 no pior cenário"
+    },
+    "prod_2_preco_min": {
+      "valor": 4860.3136,
+      "texto": "R$ 4.860,31",
+      "origem": "preço-alvo: dá a margem-alvo de 15% no pior cenário (comum.preco_para_margem)"
+    },
+    "prod_3_margem_hoje": {
+      "valor": 36.4071,
+      "texto": "36,4%",
+      "origem": "produtos.csv linha 5: lucro por venda ÷ preço, hoje (comum.margem_item)"
+    },
+    "prod_3_margem_2027": {
+      "valor": 29.3765,
+      "texto": "29,4%",
+      "origem": "produtos.csv linha 5: lucro por venda ÷ preço, 2027 no pior cenário"
+    },
+    "margem_alvo": {
+      "valor": 15,
+      "texto": "15,0%",
+      "origem": "empresa.json (margem_alvo_pct)"
+    }
+  },
+  "reforma": {
+    "regime": "presumido",
+    "simulado": true,
+    "cenarios": [
+      {
+        "aliq": 8.8,
+        "imposto_ano": 76190.4,
+        "diferenca_ano": 40237.899999999994,
+        "chave": "8_8"
+      },
+      {
+        "aliq": 11.3,
+        "imposto_ano": 97835.4,
+        "diferenca_ano": 61882.899999999994,
+        "chave": "11_3"
+      }
+    ],
+    "pior": {
+      "aliq": 11.3,
+      "imposto_ano": 97835.4,
+      "diferenca_ano": 61882.899999999994,
+      "chave": "11_3"
+    },
+    "split_giro": 6183.61111111111,
+    "b2b": 90
+  },
+  "despesas_fora": [
+    {
+      "categoria": "Softwares e assinaturas",
+      "mes": "11/2026",
+      "atual": 4600.0,
+      "media": 2620.0,
+      "acima": 1980.0,
+      "i": 0
+    }
+  ],
+  "itens_margem_baixa": [
+    {
+      "item": "Campanha de anúncios (mensal)",
+      "j": 2,
+      "m_hoje": -5.842893401015235,
+      "m_2027": -10.970158952854698,
+      "preco": 2500.0,
+      "preco_min": 4860.3135847277,
+      "qtd": 8.0
+    }
+  ],
+  "meses_aperto": [
+    "01/2026"
+  ],
+  "prioridades": [
+    {
+      "texto": "Rever o preço de Campanha de anúncios (mensal): para manter a margem-alvo, o preço precisa ser de R$ 4.860,31 (preço-alvo).",
+      "servico": "Preço certo na Reforma",
+      "chave": "prod_2_preco_min"
+    },
+    {
+      "texto": "Rever regime, créditos, cadastros e preços antes de 2027: no pior cenário, o que você recolhe de CBS/IBS fica R$ 61.882,90 por ano acima do PIS/Cofins de hoje.",
+      "servico": "Reforma Tributária Pronta",
+      "chave": "cbs_11_3_diferenca_ano"
+    },
+    {
+      "texto": "Olhar a despesa de Softwares e assinaturas: em 11/2026 ficou R$ 1.980,00 acima da média.",
+      "servico": "Painel do Empresário",
+      "chave": "desp_0_acima"
+    }
+  ]
+}
