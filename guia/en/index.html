@@ -2,41 +2,42 @@
 
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Tax Reform + Cash Flow Diagnosis: show your client how much the Tax Reform affects their cash flow</title>
 <meta content="Free, unofficial kit for accountants: using the data you already have, your AI creates a 2-page report for the business owner covering cash flow, margin, 2027 CBS/IBS under two scenarios, split payment, and 3 priorities." name="description"/>
 <meta content="Tax Reform + Cash Flow Diagnosis: how much the Tax Reform affects your client’s cash flow" property="og:title"/>
 <meta content="Your client will ask. Answer with their numbers, in 2 pages. Free kit for accountants." property="og:description"/>
-<meta content="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/assets/banner-en.jpg" property="og:image"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/assets/../capa/capa.png" property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -72,7 +73,7 @@
   .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
   .oficial{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);color:var(--txt);font-size:.92rem;max-width:100%}
   .oficial img{width:40px;height:40px;border-radius:8px;background:#fff;flex:none}
-  .oficial small{display:block;color:var(--mut,#9a9aa6);font-size:.8rem}
+  .oficial small{display:block;color:var(--mut,#9a97a8);font-size:.8rem}
   .quem-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:0 0 14px;display:block;border:1px solid var(--line)}
   .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
   .hero figure img{width:100%;height:auto;display:block}
@@ -97,7 +98,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -131,10 +132,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -161,7 +162,7 @@
   .rel h4{font-family:Sora;font-size:.95rem;margin:.9em 0 .3em}
   .rel h4:first-child{margin-top:0}
   .rel p{margin:.2em 0;color:var(--mut)}
-  .rel .sim{display:inline-block;font:700 .7rem Sora;letter-spacing:.1em;color:#1a1206;background:var(--fill);border-radius:6px;padding:.1em .5em;margin-left:.4em;vertical-align:middle}
+  .rel .sim{display:inline-block;font:700 .7rem Sora;letter-spacing:.1em;color:#0a0a14;background:var(--fill);border-radius:6px;padding:.1em .5em;margin-left:.4em;vertical-align:middle}
 </style>
 <style>
   .kits{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
@@ -171,7 +172,8 @@
   .kits b{display:block;font-family:Sora;margin-bottom:.2em}
   .kits .aqui{border-color:var(--amb)}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/" hreflang="es" rel="alternate"/></head>
+<link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
 <body>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">📊</span> Tax Reform + Cash Flow</a>
@@ -191,7 +193,7 @@
 <a class="sec" href="#prova">The proof</a>
 <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
 <button aria-label="Switch theme" class="tgl" id="themeToggle" title="Switch theme">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/contabilidade2027" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-contabilidade2027" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -205,7 +207,7 @@
 <a class="btn" href="#explicado">What you get</a>
 <a class="btn ghost" href="#comecar">How to get started</a>
 </div></div>
-<figure class="f2"><img alt="Tax Reform + Cash Flow Diagnosis: how much the Tax Reform affects your client’s cash flow, in 2 pages" src="../assets/banner-en.jpg"/></figure>
+<figure class="f2"><img alt="Tax Reform + Cash Flow Diagnosis: how much the Tax Reform affects your client’s cash flow, in 2 pages" src="../assets/../capa/capa.png"/></figure>
 </div>
 </header>
 <main>
@@ -257,7 +259,7 @@
 <section id="como"><div class="wrap">
 <span class="chip">How it works</span>
 <h2>Three pieces, <span class="amb">no jargon</span></h2>
-<figure style="margin:18px 0 22px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Tax Reform + Cash Flow Diagnosis: what changes in 2027, the client’s cash flow, price and margin, 3 priorities, verified figures, how to get started" loading="lazy" src="../assets/banner-grade-en.jpg" style="width:100%;display:block"/></figure>
+<figure style="margin:18px 0 22px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Tax Reform + Cash Flow Diagnosis: what changes in 2027, the client’s cash flow, price and margin, 3 priorities, verified figures, how to get started" loading="lazy" src="../assets/../capa/capa.png" style="width:100%;display:block"/></figure>
 <div class="grid g3">
 <div class="card"><h3>📁 The client folder</h3><p>É o <strong>client data checklist</strong>: a spreadsheet summarizing each month (revenue, costs, taxes paid, and balance) and a few answers about the business, such as its tax regime and average collection period. Expenses by type and product prices are optional and make the diagnosis more detailed.</p></div>
 <div class="card"><h3>🧮 The assessment</h3><p>É a <strong>a calculator that doesn’t forget anything</strong>. It does the same calculations, the same way, for every client, and records where each number came from. It doesn’t send anything to the internet.</p></div>
@@ -290,7 +292,7 @@
 <div class="card" style="margin-top:16px"><h3>🧰 Don't have Claude Code or Codex yet?</h3><p>They are assistants you install on your computer (Windows or Mac) and that come with the paid Claude or ChatGPT subscription. Each one's page has the download button and the step-by-step instructions, and you only have to install it once: <a href="https://claude.com/product/claude-code" rel="noopener" target="_blank">Claude Code</a> · <a href="https://openai.com/codex/" rel="noopener" target="_blank">Codex</a>. The kit was built and tested to run on your computer with one of the two.</p></div>
 <p class="mut" style="margin-top:20px">You don’t need to understand the text below: it’s for the AI. Copy and paste it.</p>
 <div class="pedido" style="margin-top:8px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Read the "contabilidade2027" kit at https://github.com/linnoff88-dev/contabilidade2027 (the README explains everything).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Read the "contabilidade2027" kit at https://github.com/linnoff88-dev/arckhe-contabilidade2027 (the README explains everything).
 I want to prepare the Tax Reform + Cash Flow Diagnosis for one of my clients. On this computer:
 1. Download the kit (ZIP or git) and first run the agency example so I can see what the report looks like.
 2. Help me set up my client’s folder in the kit/model/ format (empresa.json, mensal.csv, and,
@@ -305,12 +307,12 @@ I want to prepare the Tax Reform + Cash Flow Diagnosis for one of my clients. On
 <button class="btn" id="copiarPedido" style="margin-top:10px">Copy the prompt</button>
 </div>
 <div class="grid g2" style="margin-top:16px">
-<div class="card"><h3>🌐 Just want to take a look without installing anything?</h3><p>There’s no online version. The kit runs on your computer by design because the data belongs to your client. To see what it looks like, open the sample report for the fictional agency directly on GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/contabilidade2027/blob/main/kit/exemplos/agencia/saida-exemplo/relatorio-base.md" rel="noopener" target="_blank">View the sample report</a></p></div>
-<div class="card"><h3>⬇️ Where can you download the program?</h3><p>There’s no installer: the kit is a small folder with the program, examples, and template spreadsheet. The prompt above already tells the AI to download it. If you want the files:</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/contabilidade2027/archive/refs/heads/main.zip">Download the kit (ZIP)</a></p></div>
+<div class="card"><h3>🌐 Just want to take a look without installing anything?</h3><p>There’s no online version. The kit runs on your computer by design because the data belongs to your client. To see what it looks like, open the sample report for the fictional agency directly on GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-contabilidade2027/blob/main/kit/exemplos/agencia/saida-exemplo/relatorio-base.md" rel="noopener" target="_blank">View the sample report</a></p></div>
+<div class="card"><h3>⬇️ Where can you download the program?</h3><p>There’s no installer: the kit is a small folder with the program, examples, and template spreadsheet. The prompt above already tells the AI to download it. If you want the files:</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-contabilidade2027/archive/refs/heads/main.zip">Download the kit (ZIP)</a></p></div>
 </div>
 <div class="grid g2" style="margin-top:16px">
 <div class="card"><h3>🔒 What about the client's data?</h3><p>The kit’s program doesn’t send anything over the internet. But the AI you use (Claude Code or Codex) reads the files you open for it, and the files it reads are processed by its service. If you prefer, remove the name and CNPJ from the folder first. The report will come out the same.</p></div>
-<div class="card"><h3>🛠️ Technical and prefer to do it by hand?</h3><p>The commands, spreadsheet columns, formulas, and tests are in the GitHub README.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/contabilidade2027/blob/main/README.en.md#technical-installation" rel="noopener" target="_blank">View the technical setup</a></p></div>
+<div class="card"><h3>🛠️ Technical and prefer to do it by hand?</h3><p>The commands, spreadsheet columns, formulas, and tests are in the GitHub README.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-contabilidade2027/blob/main/README.en.md#technical-installation" rel="noopener" target="_blank">View the technical setup</a></p></div>
 </div>
 </div></section>
 <section id="base"><div class="wrap">
@@ -322,7 +324,7 @@ I want to prepare the Tax Reform + Cash Flow Diagnosis for one of my clients. On
 <div class="card"><h3>⚖️ The two scenarios</h3><p><strong>8,8%</strong> is just the value used in the official example of the Receita simulator, not a proposal. <strong>11,3%</strong> is the reference rate calculated by the TCU on 10/28/2026. The Senate sets the final one by 12/15/2026. Using both shows the client a range, not a single number.</p><p><a href="https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo" rel="noopener" target="_blank">TCU note</a></p></div>
 <div class="card"><h3>🏪 The Simples regime</h3><p>Those using Simples can pay CBS and IBS outside the DAS to give business customers full credit. The choice is made twice a year, in September and March.</p><p><a href="https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html" rel="noopener" target="_blank">LC 227/2026 in the Chamber of Deputies</a></p></div>
 </div>
-<div class="card" style="margin-top:16px"><h3>🧮 Want to check each item against the official engine?</h3><p>This kit calculates the whole company’s figures, month by month. To check an invoice item by item using the calculator provided by the Receita itself, use our other kit, the <strong>calculadora-da-reforma</strong>.</p><p><a href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/calculadora-da-reforma/guia/" rel="noopener" target="_blank">Guide to the calculator-da-reforma</a></p></div>
+<div class="card" style="margin-top:16px"><h3>🧮 Want to check each item against the official engine?</h3><p>This kit calculates the whole company’s figures, month by month. To check an invoice item by item using the calculator provided by the Receita itself, use our other kit, the <strong>calculadora-da-reforma</strong>.</p><p><a href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/" rel="noopener" target="_blank">Guide to the calculator-da-reforma</a></p></div>
 </div></section>
 <section id="prova"><div class="wrap">
 <span class="chip">The proof</span>
@@ -340,7 +342,7 @@ I want to prepare the Tax Reform + Cash Flow Diagnosis for one of my clients. On
 <li><b>We told the AI to "make mistakes" on purpose.</b><br/><span class="mut">A text claiming “about 62 thousand more” and an invented 25% margin: the checker blocked both.</span></li>
 <li><b>15 tests check the calculations by hand.</b><br/><span class="mut">Presumed Profit, Actual Profit with credits, activities with a 60% reduction, and Simples.</span></li>
 </ol>
-<p class="rod">The complete sample report is at <a href="https://github.com/linnoff88-dev/contabilidade2027/blob/main/kit/exemplos/agencia/saida-exemplo/relatorio-base.md" rel="noopener" target="_blank">relatorio-base.md</a>, and the formulas, in the README.</p>
+<p class="rod">The complete sample report is at <a href="https://github.com/linnoff88-dev/arckhe-contabilidade2027/blob/main/kit/exemplos/agencia/saida-exemplo/relatorio-base.md" rel="noopener" target="_blank">relatorio-base.md</a>, and the formulas, in the README.</p>
 </div>
 </div></section>
 <section id="kits"><div class="wrap">
@@ -371,7 +373,7 @@ I want to prepare the Tax Reform + Cash Flow Diagnosis for one of my clients. On
 <div class="wrap">
 <div class="pill">Free, unofficial kit</div><div class="pill">For accountants</div><div class="pill">PT · EN · ES</div>
 <p style="margin-top:18px">Tax Reform + Cash Flow Diagnosis · ARCKHÉ kit, unofficial · does not replace the accountant’s technical analysis · free at ARCKHÉ AI, directly on the internet ·
-      <a href="https://github.com/linnoff88-dev/contabilidade2027">linnoff88-dev/contabilidade2027</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-contabilidade2027">linnoff88-dev/contabilidade2027</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div>
 </footer>

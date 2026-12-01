@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Diagnóstico Reforma + Caixa](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/)
+[![Diagnóstico Reforma + Caixa](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/)
 
 ## What it is
 
@@ -44,8 +44,8 @@ Ready-made examples: [`kit/exemplos/agencia/saida-exemplo/relatorio-base.md`](ki
 You only need **Python 3.9+**, with no extra libraries. It uses no internet and no AI model: the script only reads and calculates.
 
 ```bash
-git clone https://github.com/linnoff88-dev/contabilidade2027 && cd contabilidade2027
-# ou baixe o ZIP: https://github.com/linnoff88-dev/contabilidade2027/archive/refs/heads/main.zip
+git clone https://github.com/linnoff88-dev/arckhe-contabilidade2027 && cd contabilidade2027
+# ou baixe o ZIP: https://github.com/linnoff88-dev/arckhe-contabilidade2027/archive/refs/heads/main.zip
 
 python3 kit/diagnostico.py kit/exemplos/agencia            # gera kit/exemplos/agencia/saida/
 python3 kit/conferir.py kit/exemplos/agencia/saida/relatorio-base.md kit/exemplos/agencia/saida/dados.json

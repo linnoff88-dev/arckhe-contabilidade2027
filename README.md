@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Diagnóstico Reforma + Caixa](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/)
+[![Diagnóstico Reforma + Caixa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/)
 
 ## O que é
 
-O seu cliente vai perguntar quanto a Reforma Tributária pesa no caixa dele em 2027. Este kit gratuito ajuda o contador a responder com os números do próprio cliente. Você coloca numa pasta o que já tem (o resumo mensal de receitas, custos, impostos e saldo e, se quiser, despesas e preços) e a sua IA monta um relatório de 2 páginas para o dono da empresa: quanto sobra, como está o caixa, quanto ele recolheria de CBS/IBS em 2027 em dois cenários de alíquota, o efeito do split payment, o que chamou a atenção e 3 prioridades. Um conferidor garante que todo número do relatório veio dos dados. Na mesma pasta do cliente rodam mais 3 kits: o **Reforma Tributária Pronta** (o que falta no cadastro, no sistema e nos contratos), o **Preço certo na Reforma** (preço mínimo e preço-alvo por produto) e o **Painel do Empresário** (o fechamento do mês em texto simples). É um kit do ARCKHÉ, não oficial, e não substitui a análise técnica do contador.
+O seu cliente vai perguntar quanto a Reforma Tributária pesa no caixa dele em 2027. Este kit gratuito ajuda o contador a responder com os números do próprio cliente. Você coloca numa pasta o que já tem (o resumo mensal de receitas, custos, impostos e saldo e, se quiser, despesas e preços) e a sua IA monta um relatório de 2 páginas para o dono da empresa: quanto sobra, como está o caixa, quanto ele recolheria de CBS/IBS em 2027 em dois cenários de alíquota, o efeito do split payment, o que chamou a atenção e 3 prioridades. Um conferidor garante que todo número do relatório veio dos dados. Na mesma pasta do cliente rodam mais 3 kits: o **Reforma Tributária Pronta** (o que falta no cadastro, no sistema e nos contratos), o **Preço certo na Reforma** (preço mínimo e preço-alvo por produto) e o **Painel do Empresário** (o fechamento do mês em texto simples). É um kit do ARCKHÉ AI, não oficial, e não substitui a análise técnica do contador.
 
 ## Os 4 kits (a mesma pasta do cliente serve para todos)
 
@@ -44,8 +44,8 @@ Exemplos prontos: [`kit/exemplos/agencia/saida-exemplo/relatorio-base.md`](kit/e
 Precisa só de **Python 3.9+**, sem bibliotecas extras. Não usa internet nem modelo de IA: o script só lê e calcula.
 
 ```bash
-git clone https://github.com/linnoff88-dev/contabilidade2027 && cd contabilidade2027
-# ou baixe o ZIP: https://github.com/linnoff88-dev/contabilidade2027/archive/refs/heads/main.zip
+git clone https://github.com/linnoff88-dev/arckhe-contabilidade2027 && cd contabilidade2027
+# ou baixe o ZIP: https://github.com/linnoff88-dev/arckhe-contabilidade2027/archive/refs/heads/main.zip
 
 python3 kit/diagnostico.py kit/exemplos/agencia            # gera kit/exemplos/agencia/saida/
 python3 kit/conferir.py kit/exemplos/agencia/saida/relatorio-base.md kit/exemplos/agencia/saida/dados.json
@@ -198,4 +198,4 @@ Serve para o passo em que a IA reescreve o relatório em linguagem simples.
 - Regras de 2027: [LC 214/2025, texto no Senado](https://legis.senado.leg.br/norma/40180341/publicacao/40181429) (arts. 12, 35, 47, 344 e 347) e [LC 227/2026, texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html) (opção do Simples). Conferido em 24/11/2026.
 - Para conferir o cálculo item por item no motor oficial da Receita, use o teste do motor da calculadora-da-reforma.
 
-Licença MIT. Kit do ARCKHÉ, não oficial. Não substitui a análise técnica do contador. Grátis no ARCKHÉ AI, direto na internet.
+Licença MIT. Kit do ARCKHÉ AI, não oficial. Não substitui a análise técnica do contador. Grátis no https://linnoff88-dev.github.io/arckhe-contabilidade2027, direto na internet.

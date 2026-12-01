@@ -5,7 +5,7 @@
 Abra o Claude Code ou o Codex numa pasta do seu computador e cole:
 
 ```text
-Leia o kit "contabilidade2027" em https://github.com/linnoff88-dev/contabilidade2027 (o README explica tudo).
+Leia o kit "contabilidade2027" em https://github.com/linnoff88-dev/arckhe-contabilidade2027 (o README explica tudo).
 Quero fazer o Diagnóstico Reforma + Caixa de um cliente meu. Neste computador:
 1. Baixe o kit (ZIP ou git) e rode primeiro o exemplo da agência, para eu ver como fica o relatório.
 2. Me ajude a montar a pasta do meu cliente no formato de kit/modelo/ (empresa.json, mensal.csv e,
@@ -23,7 +23,7 @@ Os dados do cliente ficam no seu computador. O kit não manda nada para a intern
 ## Kit 2 — Reforma Tributária Pronta
 
 ```text
-Leia o kit "contabilidade2027" em https://github.com/linnoff88-dev/contabilidade2027 (o README explica tudo).
+Leia o kit "contabilidade2027" em https://github.com/linnoff88-dev/arckhe-contabilidade2027 (o README explica tudo).
 Quero montar o plano Reforma Tributária Pronta de um cliente meu. Neste computador:
 1. Baixe o kit (ZIP ou git) e rode primeiro kit/reforma_pronta.py no exemplo da agência, para eu ver como fica o plano.
 2. Me ajude a montar na pasta do meu cliente o empresa.json (se ainda não existir) e o itens.csv (lista de produtos e serviços
@@ -38,7 +38,7 @@ Quero montar o plano Reforma Tributária Pronta de um cliente meu. Neste computa
 ## Kit 3 — Preço certo na Reforma
 
 ```text
-Leia o kit "contabilidade2027" em https://github.com/linnoff88-dev/contabilidade2027 (o README explica tudo).
+Leia o kit "contabilidade2027" em https://github.com/linnoff88-dev/arckhe-contabilidade2027 (o README explica tudo).
 Quero montar a tabela Preço certo na Reforma de um cliente meu. Neste computador:
 1. Baixe o kit (ZIP ou git) e rode primeiro kit/preco_certo.py no exemplo da agência, para eu ver como fica a tabela.
 2. Me ajude a montar na pasta do meu cliente o produtos.csv (item, preço, custo, quantidade por mês e, se eu tiver,
@@ -53,7 +53,7 @@ Quero montar a tabela Preço certo na Reforma de um cliente meu. Neste computado
 ## Kit 4 — Painel do Empresário
 
 ```text
-Leia o kit "contabilidade2027" em https://github.com/linnoff88-dev/contabilidade2027 (o README explica tudo).
+Leia o kit "contabilidade2027" em https://github.com/linnoff88-dev/arckhe-contabilidade2027 (o README explica tudo).
 Quero montar o Painel do Empresário do mês de um cliente meu. Neste computador:
 1. Baixe o kit (ZIP ou git) e rode primeiro kit/painel.py no exemplo da agência, para eu ver como fica o painel.
 2. Me ajude a atualizar na pasta do meu cliente o mensal.csv com o mês que fechou e, se eu tiver,

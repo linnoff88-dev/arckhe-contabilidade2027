@@ -2,6 +2,7 @@
 
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Business Owner Dashboard: your client's month-end close in plain text</title>
@@ -14,29 +15,29 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -72,7 +73,7 @@
   .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
   .oficial{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);color:var(--txt);font-size:.92rem;max-width:100%}
   .oficial img{width:40px;height:40px;border-radius:8px;background:#fff;flex:none}
-  .oficial small{display:block;color:var(--mut,#9a9aa6);font-size:.8rem}
+  .oficial small{display:block;color:var(--mut,#9a97a8);font-size:.8rem}
   .quem-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:0 0 14px;display:block;border:1px solid var(--line)}
   .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
   .hero figure img{width:100%;height:auto;display:block}
@@ -97,7 +98,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -131,10 +132,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -161,7 +162,7 @@
   .rel h4{font-family:Sora;font-size:.95rem;margin:.9em 0 .3em}
   .rel h4:first-child{margin-top:0}
   .rel p{margin:.2em 0;color:var(--mut)}
-  .rel .sim{display:inline-block;font:700 .7rem Sora;letter-spacing:.1em;color:#1a1206;background:var(--fill);border-radius:6px;padding:.1em .5em;margin-left:.4em;vertical-align:middle}
+  .rel .sim{display:inline-block;font:700 .7rem Sora;letter-spacing:.1em;color:#0a0a14;background:var(--fill);border-radius:6px;padding:.1em .5em;margin-left:.4em;vertical-align:middle}
 </style>
 <style>
   .kits{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
@@ -171,7 +172,8 @@
   .kits b{display:block;font-family:Sora;margin-bottom:.2em}
   .kits .aqui{border-color:var(--amb)}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/painel/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/painel/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/painel/es/" hreflang="es" rel="alternate"/></head>
+<link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/painel/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/painel/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/painel/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
 <body>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">📈</span> Business Owner Dashboard</a>
@@ -191,7 +193,7 @@
 <a class="sec" href="#prova">The proof</a>
 <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
 <button aria-label="Toggle theme" class="tgl" id="themeToggle" title="Toggle theme">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/contabilidade2027" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-contabilidade2027" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -283,7 +285,7 @@
 <div class="card" style="margin-top:16px"><h3>🧰 Don't have Claude Code or Codex yet?</h3><p>These are assistants you install on your computer (Windows or Mac) and that come with a paid Claude or ChatGPT subscription. Each one's page has the download button and the step-by-step, and the installation is done only once: <a href="https://claude.com/product/claude-code" rel="noopener" target="_blank">Claude Code</a> · <a href="https://openai.com/codex/" rel="noopener" target="_blank">Codex</a>. The kit was built and tested to run on your computer with either one of the two.</p></div>
 <p class="mut" style="margin-top:20px">You don't need to understand the text below: it's for the AI. Copy and paste it.</p>
 <div class="pedido" style="margin-top:8px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Read the "contabilidade2027" kit at https://github.com/linnoff88-dev/contabilidade2027 (the README explains everything).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Read the "contabilidade2027" kit at https://github.com/linnoff88-dev/arckhe-contabilidade2027 (the README explains everything).
 I want to put together the monthly Business Owner Dashboard (Painel do Empresário) for one of my clients. On this computer:
 1. Download the kit (ZIP or git) and first run kit/painel.py on the agency example with --hoje 2026-11-25, so I can see what the dashboard looks like.
 2. Help me update, in my client's folder, the mensal.csv and despesas.csv with the month that just closed and, if I have them,
@@ -296,12 +298,12 @@ I want to put together the monthly Business Owner Dashboard (Painel do Empresár
 <button class="btn" id="copiarPedido" style="margin-top:10px">Copy the request</button>
 </div>
 <div class="grid g2" style="margin-top:16px">
-<div class="card"><h3>🌐 Want to just look, without installing anything?</h3><p>There is no online version: the kit runs on your computer, because the data belongs to your client. To see how it looks, open the example for the fictional agency.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/contabilidade2027/blob/main/kit/exemplos/agencia/saida-painel/painel.md" rel="noopener" target="_blank">See the sample dashboard</a></p></div>
-<div class="card"><h3>⬇️ Where to download?</h3><p>It's the same kit as the Diagnostic: a small folder with the programs, the examples, and the template spreadsheets.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/contabilidade2027/archive/refs/heads/main.zip">Download the kit (ZIP)</a></p></div>
+<div class="card"><h3>🌐 Want to just look, without installing anything?</h3><p>There is no online version: the kit runs on your computer, because the data belongs to your client. To see how it looks, open the example for the fictional agency.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-contabilidade2027/blob/main/kit/exemplos/agencia/saida-painel/painel.md" rel="noopener" target="_blank">See the sample dashboard</a></p></div>
+<div class="card"><h3>⬇️ Where to download?</h3><p>It's the same kit as the Diagnostic: a small folder with the programs, the examples, and the template spreadsheets.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-contabilidade2027/archive/refs/heads/main.zip">Download the kit (ZIP)</a></p></div>
 </div>
 <div class="grid g2" style="margin-top:16px">
 <div class="card"><h3>🔒 What about the client's data?</h3><p>The program doesn't send anything to the internet. The AI you use reads the files you open for it. If you prefer, remove the name and the CNPJ beforehand: the result comes out the same.</p></div>
-<div class="card"><h3>🛠️ Technical and prefer to do it by hand?</h3><p>The spreadsheet columns, the formulas, and the tests are on the kit's GitHub page (the README).</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/contabilidade2027/blob/main/README.en.md#technical-installation" rel="noopener" target="_blank">See the technical installation</a></p></div>
+<div class="card"><h3>🛠️ Technical and prefer to do it by hand?</h3><p>The spreadsheet columns, the formulas, and the tests are on the kit's GitHub page (the README).</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-contabilidade2027/blob/main/README.en.md#technical-installation" rel="noopener" target="_blank">See the technical installation</a></p></div>
 </div>
 </div></section>
 <section id="base"><div class="wrap">
@@ -328,7 +330,7 @@ I want to put together the monthly Business Owner Dashboard (Painel do Empresár
 <li><b>The numbers match the other kits.</b><br/><span class="mut">The split payment reserve, of up to R$ 6.183,61, and the out-of-pattern expense come out of the same calculation as the Diagnostic, and a test guarantees it.</span></li>
 <li><b>12 tests check the calculations.</b><br/><span class="mut">The month's result, the comparisons, the projection based on the actual balance, the alert for profit and cash that don't match, the outdated despesas.csv, overdue accounts and those due in the next 30 days, Simples companies with no accounts entered, and date errors.</span></li>
 </ol>
-<p class="rod">The full dashboard from the example is at <a href="https://github.com/linnoff88-dev/contabilidade2027/blob/main/kit/exemplos/agencia/saida-painel/painel.md" rel="noopener" target="_blank">painel.md</a>.</p>
+<p class="rod">The full dashboard from the example is at <a href="https://github.com/linnoff88-dev/arckhe-contabilidade2027/blob/main/kit/exemplos/agencia/saida-painel/painel.md" rel="noopener" target="_blank">painel.md</a>.</p>
 </div>
 </div></section>
 <section id="kits"><div class="wrap">
@@ -357,7 +359,7 @@ I want to put together the monthly Business Owner Dashboard (Painel do Empresár
 <div class="wrap">
 <div class="pill">Free, unofficial kit</div><div class="pill">For accountants</div><div class="pill">PT · EN · ES</div>
 <p style="margin-top:18px">Business Owner Dashboard · kit 4 of 4 of contabilidade2027 · ARCKHÉ kit, unofficial · free at ARCKHÉ AI, right on the web ·
-      <a href="https://github.com/linnoff88-dev/contabilidade2027">linnoff88-dev/contabilidade2027</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-contabilidade2027">linnoff88-dev/contabilidade2027</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div>
 </footer>
