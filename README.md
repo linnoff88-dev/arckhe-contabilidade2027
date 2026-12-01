@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Diagnóstico Reforma + Caixa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/)
+[![Diagnóstico Reforma + Caixa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/index.html)
 
 ## O que é
 
@@ -12,7 +12,7 @@ O seu cliente vai perguntar quanto a Reforma Tributária pesa no caixa dele em 2
 
 | Kit | O que entrega | Programa | Guia |
 |---|---|---|---|
-| 1. Diagnóstico Reforma + Caixa | Relatório de 2 páginas: caixa, margem, CBS/IBS de 2027, split payment, 3 prioridades | `kit/diagnostico.py` | [guia](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/) |
+| 1. Diagnóstico Reforma + Caixa | Relatório de 2 páginas: caixa, margem, CBS/IBS de 2027, split payment, 3 prioridades | `kit/diagnostico.py` | [guia](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/index.html) |
 | 2. Reforma Tributária Pronta | Plano por CNPJ: pendências do cadastro (NCM/NBS, CST, cClassTrib), fornecedores e crédito, checklist e prazos | `kit/reforma_pronta.py` | [guia](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/reforma-pronta/) |
 | 3. Preço certo na Reforma | Por item: margem de hoje e em 2027, preço mínimo, preço-alvo e desconto máximo | `kit/preco_certo.py` | [guia](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/preco-certo/) |
 | 4. Painel do Empresário | Fechamento do mês em texto simples: resultado, comparações, caixa de 3 meses, contas, alertas e o que fazer | `kit/painel.py` | [guia](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/painel/) |
