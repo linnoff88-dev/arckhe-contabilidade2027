@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Diagnóstico Reforma + Caixa](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/)
+[![Diagnóstico Reforma + Caixa](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/)
 
 ## What it is
 
@@ -13,9 +13,9 @@ Your client is going to ask how much the Tax Reform will weigh on their cash flo
 | Kit | What it delivers | Program | Guide |
 |---|---|---|---|
 | 1. Diagnóstico Reforma + Caixa | 2-page report: cash, margin, 2027 CBS/IBS, split payment, 3 priorities | `kit/diagnostico.py` | [guide](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/) |
-| 2. Reforma Tributária Pronta | Plan per CNPJ: registry issues (NCM/NBS, CST, cClassTrib), suppliers and credit, checklist and deadlines | `kit/reforma_pronta.py` | [guide](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/reforma-pronta/) |
-| 3. Preço certo na Reforma | Per item: margin today and in 2027, minimum price, target price, and maximum discount | `kit/preco_certo.py` | [guide](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/preco-certo/) |
-| 4. Painel do Empresário | Month-end close in plain text: result, comparisons, 3-month cash, accounts, alerts, and what to do | `kit/painel.py` | [guide](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/painel/) |
+| 2. Reforma Tributária Pronta | Plan per CNPJ: registry issues (NCM/NBS, CST, cClassTrib), suppliers and credit, checklist and deadlines | `kit/reforma_pronta.py` | [guide](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/) |
+| 3. Preço certo na Reforma | Per item: margin today and in 2027, minimum price, target price, and maximum discount | `kit/preco_certo.py` | [guide](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/) |
+| 4. Painel do Empresário | Month-end close in plain text: result, comparisons, 3-month cash, accounts, alerts, and what to do | `kit/painel.py` | [guide](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/en/) |
 
 ## 📖 Usage guide
 
@@ -96,7 +96,7 @@ What it checks:
 - The share of purchases from Simples or MEI suppliers, which generate credit limited to what the supplier pays under Simples (LC 214, art. 47).
 - For Simples, the next window for the option to pay CBS/IBS outside the DAS (September and March; LC 123, art. 13, § 10).
 
-It does **not** say whether the code is the right one for the item: that is up to the accountant, using the official table or the [Receita's engine](https://github.com/linnoff88-dev/calculadora-da-reforma).
+It does **not** say whether the code is the right one for the item: that is up to the accountant, using the official table or the [Receita's engine](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma).
 
 ### Kit 3 — Preço certo na Reforma
 
@@ -194,7 +194,7 @@ It serves the step where the AI rewrites the report in plain language.
 
 ## Basis
 
-- Scenario rates: [kit calculadora-da-reforma](https://github.com/linnoff88-dev/calculadora-da-reforma) (the Receita's official example with 8.8% CBS) and [TCU, 10/28/2026](https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo) (11.3% reference rate; the Senate sets it by 12/15).
+- Scenario rates: [kit calculadora-da-reforma](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma) (the Receita's official example with 8.8% CBS) and [TCU, 10/28/2026](https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo) (11.3% reference rate; the Senate sets it by 12/15).
 - 2027 rules: [LC 214/2025, text at the Senate](https://legis.senado.leg.br/norma/40180341/publicacao/40181429) (arts. 12, 35, 47, 344 and 347) and [LC 227/2026, updated text at the Chamber](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html) (Simples option). Checked on 11/24/2026.
 - To check the calculation item by item in the Receita's official engine, use the calculadora-da-reforma engine test.
 

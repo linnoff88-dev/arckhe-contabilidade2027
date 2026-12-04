@@ -96,7 +96,7 @@ O que ele confere:
 - A fatia das compras de fornecedor do Simples ou MEI, que geram crédito limitado ao que o fornecedor paga no Simples (LC 214, art. 47).
 - No Simples, a próxima janela da opção de recolher a CBS/IBS fora do DAS (setembro e março; LC 123, art. 13, § 10).
 
-Ele **não** diz se o código é o certo para o item: isso é com o contador, na tabela oficial ou no [motor da Receita](https://github.com/linnoff88-dev/calculadora-da-reforma).
+Ele **não** diz se o código é o certo para o item: isso é com o contador, na tabela oficial ou no [motor da Receita](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma).
 
 ### Kit 3 — Preço certo na Reforma
 
@@ -194,7 +194,7 @@ Serve para o passo em que a IA reescreve o relatório em linguagem simples.
 
 ## Base
 
-- Alíquotas de cenário: [kit calculadora-da-reforma](https://github.com/linnoff88-dev/calculadora-da-reforma) (exemplo oficial da Receita com CBS de 8,8%) e [TCU, 28/10/2026](https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo) (alíquota de referência de 11,3%; o Senado fixa até 15/12).
+- Alíquotas de cenário: [kit calculadora-da-reforma](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma) (exemplo oficial da Receita com CBS de 8,8%) e [TCU, 28/10/2026](https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo) (alíquota de referência de 11,3%; o Senado fixa até 15/12).
 - Regras de 2027: [LC 214/2025, texto no Senado](https://legis.senado.leg.br/norma/40180341/publicacao/40181429) (arts. 12, 35, 47, 344 e 347) e [LC 227/2026, texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html) (opção do Simples). Conferido em 24/11/2026.
 - Para conferir o cálculo item por item no motor oficial da Receita, use o teste do motor da calculadora-da-reforma.
 

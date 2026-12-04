@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Diagnóstico Reforma + Caixa](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/)
+[![Diagnóstico Reforma + Caixa](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/)](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/)
 
 ## Qué es
 
@@ -13,9 +13,9 @@ Su cliente le va a preguntar cuánto pesa la Reforma Tributaria en su caja en 20
 | Kit | Qué entrega | Programa | Guía |
 |---|---|---|---|
 | 1. Diagnóstico Reforma + Caixa | Informe de 2 páginas: caja, margen, CBS/IBS de 2027, split payment, 3 prioridades | `kit/diagnostico.py` | [guía](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/) |
-| 2. Reforma Tributária Pronta | Plan por CNPJ: pendientes del registro (NCM/NBS, CST, cClassTrib), proveedores y crédito, checklist y plazos | `kit/reforma_pronta.py` | [guía](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/reforma-pronta/) |
-| 3. Preço certo na Reforma | Por ítem: margen de hoy y en 2027, precio mínimo, precio objetivo y descuento máximo | `kit/preco_certo.py` | [guía](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/preco-certo/) |
-| 4. Painel do Empresário | Cierre del mes en texto simple: resultado, comparaciones, caja de 3 meses, cuentas, alertas y qué hacer | `kit/painel.py` | [guía](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/painel/) |
+| 2. Reforma Tributária Pronta | Plan por CNPJ: pendientes del registro (NCM/NBS, CST, cClassTrib), proveedores y crédito, checklist y plazos | `kit/reforma_pronta.py` | [guía](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/) |
+| 3. Preço certo na Reforma | Por ítem: margen de hoy y en 2027, precio mínimo, precio objetivo y descuento máximo | `kit/preco_certo.py` | [guía](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/) |
+| 4. Painel do Empresário | Cierre del mes en texto simple: resultado, comparaciones, caja de 3 meses, cuentas, alertas y qué hacer | `kit/painel.py` | [guía](https://linnoff88-dev.github.io/arckhe-contabilidade2027/guia/es/) |
 
 ## 📖 Guía de uso
 
@@ -96,7 +96,7 @@ Qué verifica:
 - La porción de las compras a proveedores del Simples o MEI, que generan crédito limitado a lo que el proveedor paga en el Simples (LC 214, art. 47).
 - En el Simples, la próxima ventana de la opción de recaudar la CBS/IBS fuera del DAS (septiembre y marzo; LC 123, art. 13, § 10).
 
-**No** dice si el código es el correcto para el ítem: eso le corresponde al contador, en la tabla oficial o en el [motor de la Receita](https://github.com/linnoff88-dev/calculadora-da-reforma).
+**No** dice si el código es el correcto para el ítem: eso le corresponde al contador, en la tabla oficial o en el [motor de la Receita](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma).
 
 ### Kit 3 — Preço certo na Reforma
 
@@ -194,7 +194,7 @@ Sirve para el paso en que la IA reescribe el informe en lenguaje simple.
 
 ## Base
 
-- Alícuotas de escenario: [kit calculadora-da-reforma](https://github.com/linnoff88-dev/calculadora-da-reforma) (ejemplo oficial de la Receita con CBS de 8,8%) y [TCU, 28/10/2026](https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo) (alícuota de referencia de 11,3%; el Senado la fija hasta el 15/12).
+- Alícuotas de escenario: [kit calculadora-da-reforma](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma) (ejemplo oficial de la Receita con CBS de 8,8%) y [TCU, 28/10/2026](https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo) (alícuota de referencia de 11,3%; el Senado la fija hasta el 15/12).
 - Reglas de 2027: [LC 214/2025, texto en el Senado](https://legis.senado.leg.br/norma/40180341/publicacao/40181429) (arts. 12, 35, 47, 344 y 347) y [LC 227/2026, texto actualizado en la Cámara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html) (opción del Simples). Verificado el 24/11/2026.
 - Para verificar el cálculo ítem por ítem en el motor oficial de la Receita, use la prueba del motor de la calculadora-da-reforma.
 
