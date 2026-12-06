@@ -198,4 +198,4 @@ Serve para o passo em que a IA reescreve o relatório em linguagem simples.
 - Regras de 2027: [LC 214/2025, texto no Senado](https://legis.senado.leg.br/norma/40180341/publicacao/40181429) (arts. 12, 35, 47, 344 e 347) e [LC 227/2026, texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html) (opção do Simples). Conferido em 24/11/2026.
 - Para conferir o cálculo item por item no motor oficial da Receita, use o teste do motor da calculadora-da-reforma.
 
-Licença MIT. Kit do ARCKHÉ AI, não oficial. Não substitui a análise técnica do contador. Grátis no https://linnoff88-dev.github.io/arckhe-contabilidade2027, direto na internet.
+Licença MIT. Kit do ARCKHÉ AI, não oficial. Não substitui a análise técnica do contador. Grátis no https://linnoff88-dev.github.io/arckhe-contabilidade2027,/ direto na internet.
